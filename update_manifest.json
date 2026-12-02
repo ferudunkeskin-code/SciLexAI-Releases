@@ -1,7 +1,7 @@
 {
-  "version": "1.01.13",
-  "installer_url": "https://github.com/ferudunkeskin-code/SciLexAI-Releases/releases/download/1.01.13/SciLexAI_v1.01.13_Setup.exe",
-  "sha256": "1927d5ee51b35bf9b0a5eda7d0d2c1700339062f575cca63f21035a864093b7c",
-  "size_bytes": 220294086,
-  "notes": "Yeni: 📷 Telefondan / Panodan Sayfa Al — QR kodu telefonla okutun, çektiğiniz sayfalar Wi-Fi üzerinden doğrudan programa gelir; internetten kopyaladığınız bir resmi de yapıştırabilirsiniz. PDF yerine resimlerle (JPG, PNG) proje, yeni tür \"Belge\", Dosya › Projeye Sayfa Ekle. Çevrilen her sayfanın altında hangi yapay zekâyla çevrildiği görünür.\nDüzeltildi: 1.01.9'daki kaydetme hatası, Gemini yanıtlarının reddedilmesi, tek sayfalık/fotoğraf projelerinde ilk sayfanın okunmaması."
+  "version": "1.01.14",
+  "installer_url": "https://github.com/ferudunkeskin-code/SciLexAI-Releases/releases/download/1.01.14/SciLexAI_v1.01.14_Setup.exe",
+  "sha256": "afc21009ec521e7601458f3abafb1ef7375e1f2729c64f5b0d9b772187c9b5f2",
+  "size_bytes": 220307819,
+  "notes": "Yeni: 🧾 Akıllı şablon kaydı — her kitabın tarayıcı AI şablonunun bir kimliği var; program hangi kitabın şablonunun hangi yapay zekâda, hangi sohbette ya da projede olduğunu kalıcı olarak hatırlar. Başka bir kitabın sohbetine yapıştırılan paket fark edilir ve uyarı verilir. \"Şablon projede kayıtlı\" ile Claude/ChatGPT projesine kaydedilen şablon bir daha gönderilmez. Şablon artık ilk paketle tek mesajda gidebilir (\"Hazırım\" beklenmez). Taranmış sayfa görüntüleri 🖼 düğmesiyle tek tek panoya kopyalanır. PDF panelinde iki parmakla, dokunmatik yüzeyle ve Ctrl+tekerlekle yakınlaştırma artık Chrome'daki gibi anında ve akıcı."
 }
