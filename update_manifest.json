@@ -1,7 +1,7 @@
 {
-  "version": "1.01.14",
-  "installer_url": "https://github.com/ferudunkeskin-code/SciLexAI-Releases/releases/download/1.01.14/SciLexAI_v1.01.14_Setup.exe",
-  "sha256": "afc21009ec521e7601458f3abafb1ef7375e1f2729c64f5b0d9b772187c9b5f2",
-  "size_bytes": 220307819,
-  "notes": "Yeni: 🧾 Akıllı şablon kaydı — her kitabın tarayıcı AI şablonunun bir kimliği var; program hangi kitabın şablonunun hangi yapay zekâda, hangi sohbette ya da projede olduğunu kalıcı olarak hatırlar. Başka bir kitabın sohbetine yapıştırılan paket fark edilir ve uyarı verilir. \"Şablon projede kayıtlı\" ile Claude/ChatGPT projesine kaydedilen şablon bir daha gönderilmez. Şablon artık ilk paketle tek mesajda gidebilir (\"Hazırım\" beklenmez). Taranmış sayfa görüntüleri 🖼 düğmesiyle tek tek panoya kopyalanır. PDF panelinde iki parmakla, dokunmatik yüzeyle ve Ctrl+tekerlekle yakınlaştırma artık Chrome'daki gibi anında ve akıcı."
+  "version": "1.01.15",
+  "installer_url": "https://github.com/ferudunkeskin-code/SciLexAI-Releases/releases/download/1.01.15/SciLexAI_v1.01.15_Setup.exe",
+  "sha256": "2f2fb4369e032d679c850fbd0afd2923b1e9e136273c973ab58dd3e159b7c2da",
+  "size_bytes": 220383314,
+  "notes": "Yeni: 🪟 Tarayıcıda çeviri için hep önde duran küçük panel — şablon ya da sayfa paketi panoya konunca Sayfaları Çevir penceresi gizlenir, yerine tarayıcının üstünde kalan küçük bir panel açılır. Panel kitabı, yapay zekâyı, paket numarasını, PDF sayfalarını ve hangi adımda olduğunuzu gösterir; odak almaz, Ctrl+V doğrudan sohbete gider. 📋 Sürükle-bırak yok: metni yapıştırınca sayfa görüntüleri sırayla kendiliğinden panoya gelir (her biri için bir Ctrl+V). Şablonu yapıştırınca sayfa paketi de panoya gelir; \"Hazırım\"ı kopyalarsanız paket yeniden konur. Bölümün son paketi kaydedilince panel kapanır ve program öne gelir. Programın açtığı uyarılar artık tarayıcının arkasında kalmaz."
 }
