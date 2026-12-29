@@ -1,7 +1,7 @@
 {
-  "version": "1.01.16",
-  "installer_url": "https://github.com/ferudunkeskin-code/SciLexAI-Releases/releases/download/1.01.16/SciLexAI_v1.01.16_Setup.exe",
-  "sha256": "5e3a9f056049b9bf5ff0d7729e8f1d078a098905bd857e5e3528458d78373e85",
-  "size_bytes": 220361482,
-  "notes": "Yeni: 📚 İlgili Makaleler — okuduğunuz makalede geçen başka bir makaleyi proje olarak ekleyip ona geçebilirsiniz. Bağlantıya (PDF, OCR ya da Çeviri panelinde) sağ tıklayın: indirdiğiniz PDF'den proje kurun, var olan projeye bağlayın ya da projesini açın. Üst çubuktaki 📚 düğmesi bağlı makaleleri, açık sayfadaki öbür bağlantıları ve bu makaleye gönderme yapan projeleri (← geri dönüş) gösterir.\n\nYeni: 🔁 PDF'yi Yeni Sürümle Değiştir (Dosya menüsü) — yazmakta olduğunuz makalenin yeni PDF'sini aynı projeye koyar. Program eski ve yeni sayfaları karşılaştırıp değişenleri gösterir; çeviriler, notlar, ilgili dosyalar ve makale bağları projede kalır, sayfa numaraları kaydıysa birlikte kayar. Önce eski hâlin kopyası alınır; Dosya menüsündeki ↩ Geri Yükle ile dönülebilir."
+  "version": "1.01.17",
+  "installer_url": "https://github.com/ferudunkeskin-code/SciLexAI-Releases/releases/download/1.01.17/SciLexAI_v1.01.17_Setup.exe",
+  "sha256": "8253672713340c7b64f799187c7a5f56d4b4f87183a04fb03740e60361192670",
+  "size_bytes": 220783181,
+  "notes": "Yeni: 📚 İlgili Makaleler — okuduğunuz makalede geçen başka bir makaleyi proje olarak ekleyip ona geçebilirsiniz. Bağlantıya (PDF, OCR ya da Çeviri panelinde) sağ tıklayın: indirdiğiniz PDF'den proje kurun, var olan projeye bağlayın ya da projesini açın. Üst çubuktaki 📚 düğmesi bağlı makaleleri, açık sayfadaki öbür bağlantıları ve bu makaleye gönderme yapan projeleri (← geri dönüş) gösterir.\n\nYeni: 🔁 PDF'yi Yeni Sürümle Değiştir (Dosya menüsü) — yazmakta olduğunuz makalenin yeni PDF'sini aynı projeye koyar. Program eski ve yeni sayfaları karşılaştırıp değişenleri gösterir; çeviriler, notlar, ilgili dosyalar ve makale bağları projede kalır, sayfa numaraları kaydıysa birlikte kayar. Önce eski hâlin kopyası alınır; Dosya menüsündeki ↩ Geri Yükle ile dönülebilir.\n\nYeni: 📖 Programın kendi simgesi — masaüstü kısayolu, görev çubuğu, kurulum dosyası ve açılış ekranı."
 }
